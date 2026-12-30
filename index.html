@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AS-plast.kz</title>
+  <style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #ffffff;
+  color: #141821;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e8ee;
+  padding-top: 18px;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.logo-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.logo-mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #141821;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.04em;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.logo-black {
+  color: #111318;
+}
+
+.logo-red {
+  color: #d10000;
+}
+
+.phone {
+  display: inline-block;
+  font-size: 19px;
+  font-weight: 700;
+  color: #141821;
+  text-decoration: none;
+  margin-bottom: 2px;
+}
+
+.phone:hover {
+  color: #d10000;
+}
+
+.schedule {
+  font-size: 13px;
+  color: #5b6474;
+}
+
+.lang-switch {
+  display: inline-flex;
+  background: #eef0f4;
+  border-radius: 12px;
+  padding: 3px;
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  padding: 8px 13px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #4b5563;
+  cursor: pointer;
+}
+
+.lang-btn.active {
+  background: #161b26;
+  color: #ffffff;
+}
+
+.header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 16px 0 18px;
+}
+
+.admin-triangle {
+  border: none;
+  background: transparent;
+  color: #111318;
+  font-size: 12px;
+  line-height: 1;
+  padding: 6px;
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+.admin-triangle:hover {
+  opacity: 1;
+}
+
+.admin-triangle.active {
+  color: #d10000;
+  opacity: 1;
+}
+
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  background: #ffffff;
+  color: #141821;
+  border: 1px solid #d5dae2;
+}
+
+.btn-whatsapp:hover {
+  background: #f8fafc;
+}
+
+.wa-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #16a34a;
+  color: #ffffff;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.main-nav {
+  border-top: 1px solid #eceef2;
+}
+
+.nav-row {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.nav-link {
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 600;
+  color: #525b6c;
+  white-space: nowrap;
+  cursor: pointer;
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover {
+  color: #141821;
+}
+
+.nav-link.active {
+  color: #141821;
+  border-bottom-color: #d10000;
+}
+
+.page-content {
+  padding-top: 26px;
+  padding-bottom: 56px;
+}
+
+.page-section {
+  display: none;
+}
+
+.page-section.active {
+  display: block;
+}
+
+.section-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.spaced-top {
+  margin-top: 34px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.section-heading {
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e8ee;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+}
+
+.form-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.form-box input[type="text"],
+.modal-form input {
+  flex: 1 1 210px;
+  padding: 11px 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.form-box input[type="file"] {
+  font-size: 13px;
+  align-self: center;
+}
+
+.btn-dark {
+  background: #161b26;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 11px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-dark:hover {
+  background: #273043;
+}
+
+.btn-google {
+  background: #ffffff;
+  color: #141821;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 9px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-light {
+  background: #eaeef4;
+  color: #161b26;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-light:hover {
+  background: #dde3ec;
+}
+
+.btn-delete {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+
+.work-card,
+.client-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.row-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.work-caption,
+.client-name {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.thumbs-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.thumb {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #dde3ec;
+  cursor: zoom-in;
+  flex-shrink: 0;
+  background: #eef2f7;
+  transition: transform 0.15s ease;
+}
+
+.thumb:hover {
+  transform: scale(1.05);
+}
+
+.video-thumb-wrap {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #dde3ec;
+  cursor: pointer;
+  background: #141821;
+  flex-shrink: 0;
+}
+
+.video-thumb-wrap video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.video-badge {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 18px;
+  background: rgba(15, 23, 42, 0.35);
+}
+
+.upload-inline {
+  font-size: 12px;
+  font-weight: 600;
+  color: #161b26;
+  background: #eef2f7;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.upload-inline:hover {
+  background: #e1e7f0;
+}
+
+.upload-inline input {
+  display: none;
+}
+
+.clients-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-bar,
+.qr-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+  margin-bottom: 12px;
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.auth-text {
+  font-size: 14px;
+  color: #374151;
+}
+
+.qr-url {
+  font-size: 13px;
+  color: #4b5563;
+  word-break: break-all;
+}
+
+.review-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.review-body {
+  flex: 1 1 260px;
+}
+
+.review-meta {
+  font-size: 11px;
+  color: #1d4ed8;
+  background: #eff6ff;
+  padding: 2px 7px;
+  border-radius: 999px;
+  margin-left: 6px;
+  font-weight: 600;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 14, 23, 0.86);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox img,
+.lightbox video {
+  max-width: 95vw;
+  max-height: 82vh;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.lightbox-caption {
+  color: #ffffff;
+  margin-top: 12px;
+  font-size: 15px;
+  text-align: center;
+}
+
+.lightbox-close {
+  position: fixed;
+  top: 14px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 40px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.modal-card {
+  position: relative;
+  background: #ffffff;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.modal-card h2 {
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+  color: #4b5563;
+}
+
+.status-text {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #15803d;
+  font-weight: 600;
+}
+
+.error-text {
+  min-height: 20px;
+  margin-top: 6px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <div class="brand-block">
+          <div class="logo-row">
+            <span class="logo-mark" aria-hidden="true">AS</span>
+            <span class="logo" aria-label="AS-plast.kz">
+              <span class="logo-black">AS-</span><span class="logo-red">plast</span><span class="logo-black">.</span><span class="logo-black" id="brandSuffix">kz</span>
+            </span>
+          </div>
+          <a href="tel:+77000000000" class="phone" id="phoneLink">+7 (700) 000-00-00</a>
+          <div class="schedule" id="scheduleText">Пн–Пт 08:00–18:00, Сб 09:00–15:00</div>
+        </div>
+
+        <div class="lang-switch" role="group" aria-label="Переключение языка">
+          <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+          <button type="button" class="lang-btn" data-lang="kz">KZ</button>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a href="https://wa.me" target="_blank" rel="noopener" class="btn-whatsapp" id="whatsappLink">
+          <span class="wa-dot" aria-hidden="true">W</span>
+          <span>WhatsApp</span>
+        </a>
+        <button type="button" class="admin-triangle" id="adminToggleBtn" title="Вход" aria-label="Вход">&#9650;</button>
+        <button type="button" class="btn-light owner-only" id="changePinBtn" hidden></button>
+        <button type="button" class="btn-light owner-only" id="logoutOwnerBtn" hidden></button>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Основное меню">
+      <div class="container nav-row">
+        <button type="button" class="nav-link active" data-section="home" id="navHome">Главная</button>
+        <button type="button" class="nav-link" data-section="systems" id="navSystems">Оконные системы</button>
+        <button type="button" class="nav-link" data-section="accessories" id="navAccessories">Аксессуары</button>
+        <button type="button" class="nav-link" data-section="services" id="navServices">Услуги</button>
+        <button type="button" class="nav-link" data-section="reviews" id="navReviews">Отзывы</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page-content">
+    <section id="section-home" class="page-section active">
+      <div class="section-top">
+        <h2 class="section-heading" id="worksTitle">Выполненные работы</h2>
+        <button type="button" class="btn-light owner-only" data-toggle-form="workForm" id="toggleWorkFormBtn" hidden></button>
+      </div>
+
+      <form id="workForm" class="card form-box owner-form" hidden>
+        <input type="text" id="workCaptionRu" required>
+        <input type="text" id="workCaptionKz">
+        <input type="file" id="workMedia" accept="image/*,video/*" multiple>
+        <button type="submit" class="btn-dark" id="workSubmitBtn"></button>
+      </form>
+
+      <div id="worksList" class="works-grid"></div>
+
+      <div class="section-top spaced-top">
+        <h2 class="section-heading" id="clientsTitle">Крупные клиенты</h2>
+        <button type="button" class="btn-light owner-only" data-toggle-form="clientForm" id="toggleClientFormBtn" hidden></button>
+      </div>
+
+      <form id="clientForm" class="card form-box owner-form" hidden>
+        <input type="text" id="clientNameRu" required>
+        <input type="text" id="clientNameKz">
+        <input type="file" id="clientMedia" accept="image/*,video/*" multiple>
+        <button type="submit" class="btn-dark" id="clientSubmitBtn"></button>
+      </form>
+
+      <div id="clientsList" class="clients-list"></div>
+    </section>
+
+    <section id="section-systems" class="page-section">
+      <div class="section-top">
+        <h1 class="page-title" id="systemsTitle">Оконные системы</h1>
+        <button type="button" class="btn-light owner-only" data-toggle-form="systemsForm" id="toggleSystemsFormBtn" hidden></button>
+      </div>
+
+      <form id="systemsForm" class="card form-box owner-form" hidden>
+        <input type="text" id="systemsNameRu" required>
+        <input type="text" id="systemsNameKz">
+        <input type="file" id="systemsMedia" accept="image/*,video/*" multiple>
+        <button type="submit" class="btn-dark" id="systemsSubmitBtn"></button>
+      </form>
+
+      <div id="systemsList" class="clients-list"></div>
+    </section>
+
+    <section id="section-accessories" class="page-section">
+      <div class="section-top">
+        <h1 class="page-title" id="accessoriesTitle">Аксессуары</h1>
+        <button type="button" class="btn-light owner-only" data-toggle-form="accessoriesForm" id="toggleAccessoriesFormBtn" hidden></button>
+      </div>
+
+      <form id="accessoriesForm" class="card form-box owner-form" hidden>
+        <input type="text" id="accessoriesNameRu" required>
+        <input type="text" id="accessoriesNameKz">
+        <input type="file" id="accessoriesMedia" accept="image/*,video/*" multiple>
+        <button type="submit" class="btn-dark" id="accessoriesSubmitBtn"></button>
+      </form>
+
+      <div id="accessoriesList" class="clients-list"></div>
+    </section>
+
+    <section id="section-services" class="page-section">
+      <div class="section-top">
+        <h1 class="page-title" id="servicesTitle">Услуги</h1>
+        <button type="button" class="btn-light owner-only" data-toggle-form="servicesForm" id="toggleServicesFormBtn" hidden></button>
+      </div>
+
+      <form id="servicesForm" class="card form-box owner-form" hidden>
+        <input type="text" id="servicesNameRu" required>
+        <input type="text" id="servicesNameKz">
+        <input type="file" id="servicesMedia" accept="image/*,video/*" multiple>
+        <button type="submit" class="btn-dark" id="servicesSubmitBtn"></button>
+      </form>
+
+      <div id="servicesList" class="clients-list"></div>
+    </section>
+
+    <section id="section-reviews" class="page-section">
+      <h1 class="page-title" id="reviewsTitle">Отзывы клиентов</h1>
+
+      <div class="card auth-bar">
+        <div id="googleUserInfo" class="auth-text"></div>
+        <div class="auth-buttons">
+          <button type="button" id="googleSignInBtn" class="btn-google"></button>
+          <button type="button" id="googleSignOutBtn" class="btn-light" hidden></button>
+        </div>
+      </div>
+
+      <div class="card qr-box">
+        <div>
+          <strong id="qrLabel"></strong>
+          <div class="qr-url" id="qrAddressPreview"></div>
+        </div>
+        <button type="button" id="copyQrBtn" class="btn-light"></button>
+      </div>
+
+      <form id="reviewForm" class="card form-box">
+        <input type="text" id="reviewAuthor" required>
+        <input type="text" id="reviewText" required>
+        <input type="file" id="reviewMedia" accept="image/*,video/*" multiple>
+        <button type="submit" class="btn-dark" id="reviewSubmitBtn"></button>
+      </form>
+      <p id="reviewError" class="error-text"></p>
+
+      <div id="reviewsList" class="clients-list"></div>
+    </section>
+  </main>
+
+  <!-- Окно входа по паролю (открывается чёрным треугольником) -->
+  <div id="adminModal" class="lightbox" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" id="closeAdminBtn" class="modal-close" aria-label="Закрыть">&times;</button>
+      <h2 id="adminModalTitle"></h2>
+      <form id="adminLoginForm" class="modal-form">
+        <input type="password" id="adminPinInput" required>
+        <button type="submit" class="btn-dark full-width" id="adminLoginBtn"></button>
+      </form>
+      <p id="adminError" class="error-text"></p>
+    </div>
+  </div>
+
+  <!-- Окно смены пароля -->
+  <div id="pinModal" class="lightbox" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" id="closePinBtn" class="modal-close" aria-label="Закрыть">&times;</button>
+      <h2 id="pinModalTitle"></h2>
+      <form id="pinChangeForm" class="modal-form">
+        <input type="password" id="newPinInput" required>
+        <button type="submit" class="btn-dark full-width" id="pinSaveBtn"></button>
+      </form>
+      <p id="pinStatus" class="status-text"></p>
+    </div>
+  </div>
+
+  <!-- Просмотр фото и видео на весь экран -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Закрыть">&times;</button>
+    <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
+    <video id="lightboxVideo" controls playsinline hidden></video>
+    <div id="lightboxCaption" class="lightbox-caption"></div>
+  </div>
+
+  <script>
+/* =====================================================================
+   ВСЁ, ЧТО ТЫ МЕНЯЕШЬ САМА (ПРОСТО ЗАМЕНЯЙ ТЕКСТ В КАВЫЧКАХ)
+   ru — текст на русском
+   kz — текст на казахском
+   ===================================================================== */
+
+// 1. ПАРОЛЬ ВЛАДЕЛЬЦА ПО УМОЛЧАНИЮ (вход через чёрный треугольник ▲; внутри можно сменить)
+const OWNER_PIN = "AS-plast.kz30.12.2026";
+
+// 2. ХВОСТ НАЗВАНИЯ ПОСЛЕ ТОЧКИ В AS-plast.kz
+const BRAND_SUFFIX = "kz";
+
+// 3. ЗДЕСЬ НОМЕР ТЕЛЕФОНА
+const PHONE_DISPLAY = {
+  ru: "+7 (702) 356-61-60",
+  kz: "+7 (702) 356-61-60"
+};
+const PHONE_LINK = "+77023566160";
+
+// 4. ЗДЕСЬ НОМЕР ДЛЯ WHATSAPP (только цифры, начиная с 7)
+const WHATSAPP_NUMBER = "77023566160";
+
+// 5. ЗДЕСЬ АДРЕС ДЛЯ ТВОЕГО QR-КОДА (хвост адреса или полная ссылка с #reviews)
+const QR_REVIEWS_URL = "#reviews";
+
+// 6. ЗДЕСЬ ГРАФИК РАБОТЫ
+const SCHEDULE = {
+  ru: "Пн–Пт 08:00–18:00, Сб 09:00–15:00",
+  kz: "Дс–Жм 08:00–18:00, Сб 09:00–15:00"
+};
+
+// 7. СПИСОК ВЫПОЛНЕННЫХ РАБОТ
+const DEFAULT_WORKS = [
+  {
+    caption: { ru: "Остекление загородного дома", kz: "Қала сыртындағы үйді әйнектеу" },
+    media: []
+  },
+  {
+    caption: { ru: "Панорамная веранда и двери", kz: "Панорамалық веранда және есіктер" },
+    media: []
+  }
+];
+
+// 8. СПИСОК КРУПНЫХ КЛИЕНТОВ
+const DEFAULT_CLIENTS = [
+  {
+    name: { ru: "Первый крупный клиент", kz: "Бірінші ірі клиент" },
+    media: []
+  },
+  {
+    name: { ru: "Второй крупный клиент", kz: "Екінші ірі клиент" },
+    media: []
+  }
+];
+
+// 9. СПИСКИ ДЛЯ ВКЛАДОК «ОКОННЫЕ СИСТЕМЫ», «АКСЕССУАРЫ», «УСЛУГИ»
+const DEFAULT_SYSTEMS = [
+  {
+    name: { ru: "Оконная система 1", kz: "Терезе жүйесі 1" },
+    media: []
+  }
+];
+
+const DEFAULT_ACCESSORIES = [
+  {
+    name: { ru: "Аксессуар 1", kz: "Аксессуар 1" },
+    media: []
+  }
+];
+
+const DEFAULT_SERVICES = [
+  {
+    name: { ru: "Услуга 1", kz: "Қызмет 1" },
+    media: []
+  }
+];
+
+// 10. СПИСОК ЗАПРЕЩЁННЫХ СЛОВ (корни матов на русском и казахском)
+const BAD_WORDS = [
+  "бля", "хуй", "хуе", "хуя", "пизд", "ебат", "ебан", "ебу", "ёб", "сук",
+  "мудак", "гандон", "шлюх", "залуп", "пидор", "пидар", "дерьм", "говн",
+  "қотақ", "котак", "сіг", "сиг", "амшық", "амшык", "боқ", "бок"
+];
+
+/* =====================================================================
+   РАБОЧИЙ КОД САЙТА
+   ===================================================================== */
+
+const EMPTY_GIF = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==";
+
+const UI_TEXT = {
+  ru: {
+    adminModalTitle: "Вход для владельца",
+    adminPinPlaceholder: "Введите пароль",
+    adminLoginBtn: "Войти",
+    adminWrong: "Неверный пароль.",
+    changePinBtn: "Сменить пароль",
+    logoutOwnerBtn: "Выйти",
+    pinModalTitle: "Смена пароля",
+    newPinPlaceholder: "Новый пароль",
+    pinSaveBtn: "Сохранить пароль",
+    pinSaved: "Пароль обновлён.",
+    navHome: "Главная",
+    navSystems: "Оконные системы",
+    navAccessories: "Аксессуары",
+    navServices: "Услуги",
+    navReviews: "Отзывы",
+    worksTitle: "Выполненные работы",
+    toggleWorkForm: "+ Добавить работу",
+    workCaptionRu: "Название (на русском)",
+    workCaptionKz: "Название (на казахском, необязательно)",
+    workSubmit: "Сохранить",
+    clientsTitle: "Крупные клиенты",
+    toggleClientForm: "+ Добавить клиента",
+    clientNameRu: "Название (на русском)",
+    clientNameKz: "Название (на казахском, необязательно)",
+    clientSubmit: "Сохранить",
+    toggleItemForm: "+ Добавить",
+    itemNameRu: "Название (на русском)",
+    itemNameKz: "Название (на казахском, необязательно)",
+    itemSubmit: "Сохранить",
+    addMedia: "+ Фото / видео",
+    reviewsTitle: "Отзывы клиентов",
+    guestAuth: "Режим без регистрации — можно писать сразу",
+    googleBtn: "Быстрый вход через Google",
+    googleOut: "Выйти",
+    qrLabel: "Адрес для твоего QR-кода (сразу открывает отзывы):",
+    copyBtn: "Скопировать адрес",
+    copiedBtn: "Скопировано",
+    reviewAuthor: "Ваше имя",
+    reviewText: "Напишите отзыв о работе",
+    reviewSubmit: "Отправить отзыв",
+    deleteBtn: "Удалить",
+    profanityError: "Отзыв не опубликован: уберите нецензурные слова.",
+    googlePrompt: "Введите имя или почту Google для быстрого входа:"
+  },
+  kz: {
+    adminModalTitle: "Иесі үшін кіру",
+    adminPinPlaceholder: "Құпиясөзді енгізіңіз",
+    adminLoginBtn: "Кіру",
+    adminWrong: "Құпиясөз қате.",
+    changePinBtn: "Құпиясөзді ауыстыру",
+    logoutOwnerBtn: "Шығу",
+    pinModalTitle: "Құпиясөзді ауыстыру",
+    newPinPlaceholder: "Жаңа құпиясөз",
+    pinSaveBtn: "Құпиясөзді сақтау",
+    pinSaved: "Құпиясөз сақталды.",
+    navHome: "Басты бет",
+    navSystems: "Терезе жүйелері",
+    navAccessories: "Аксессуарлар",
+    navServices: "Қызметтер",
+    navReviews: "Пікірлер",
+    worksTitle: "Орындалған жұмыстар",
+    toggleWorkForm: "+ Жұмыс қосу",
+    workCaptionRu: "Атауы (орысша)",
+    workCaptionKz: "Атауы (қазақша, міндетті емес)",
+    workSubmit: "Сақтау",
+    clientsTitle: "Ірі клиенттер",
+    toggleClientForm: "+ Клиент қосу",
+    clientNameRu: "Атауы (орысша)",
+    clientNameKz: "Атауы (қазақша, міндетті емес)",
+    clientSubmit: "Сақтау",
+    toggleItemForm: "+ Қосу",
+    itemNameRu: "Атауы (орысша)",
+    itemNameKz: "Атауы (қазақша, міндетті емес)",
+    itemSubmit: "Сақтау",
+    addMedia: "+ Сурет / видео",
+    reviewsTitle: "Клиенттердің пікірлері",
+    guestAuth: "Тіркеусіз режим — бірден жазуға болады",
+    googleBtn: "Google арқылы жылдам кіру",
+    googleOut: "Шығу",
+    qrLabel: "QR-кодқа арналған мекенжай (пікірлерді бірден ашады):",
+    copyBtn: "Мекенжайды көшіру",
+    copiedBtn: "Көшірілді",
+    reviewAuthor: "Атыңыз",
+    reviewText: "Жұмыс туралы пікір жазыңыз",
+    reviewSubmit: "Пікір қалдыру",
+    deleteBtn: "Өшіру",
+    profanityError: "Пікір жарияланбады: балағат сөздерді алып тастаңыз.",
+    googlePrompt: "Жылдам кіру үшін Google атыңызды немесе поштаңызды енгізіңіз:"
+  }
+};
+
+function loadData(key, fallback) {
+  try {
+    const saved = localStorage.getItem(key);
+    return saved ? JSON.parse(saved) : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function saveData(key, value) {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+  } catch {}
+}
+
+let currentLang = "ru";
+let ownerPin = String(loadData("asplast_owner_pin", OWNER_PIN));
+let isOwner = false;
+try {
+  isOwner = sessionStorage.getItem("asplast_owner") === "1";
+} catch {
+  isOwner = false;
+}
+let memoryMyReviewIds = [];
+
+function getMyReviewIds() {
+  const saved = loadData("asplast_my_review_ids", null);
+  if (Array.isArray(saved)) return saved;
+  return memoryMyReviewIds;
+}
+
+function addMyReviewId(id) {
+  if (!memoryMyReviewIds.includes(id)) {
+    memoryMyReviewIds.push(id);
+  }
+  const ids = getMyReviewIds().slice();
+  if (!ids.includes(id)) {
+    ids.push(id);
+  }
+  saveData("asplast_my_review_ids", ids);
+}
+
+function pickText(field) {
+  if (typeof field === "string") return field;
+  return field[currentLang] || field.ru || field.kz || "";
+}
+
+function makeWindowPreview(label) {
+  const canvas = document.createElement("canvas");
+  canvas.width = 320;
+  canvas.height = 220;
+  const ctx = canvas.getContext("2d");
+
+  ctx.fillStyle = "#e8eef6";
+  ctx.fillRect(0, 0, 320, 220);
+
+  ctx.fillStyle = "#ffffff";
+  ctx.strokeStyle = "#cbd5e1";
+  ctx.lineWidth = 5;
+  ctx.fillRect(78, 24, 164, 142);
+  ctx.strokeRect(78, 24, 164, 142);
+
+  ctx.fillStyle = "#bae6fd";
+  ctx.fillRect(92, 38, 62, 114);
+  ctx.fillStyle = "#93c5fd";
+  ctx.fillRect(166, 38, 62, 114);
+
+  ctx.fillStyle = "#1e293b";
+  ctx.font = "bold 14px Arial, sans-serif";
+  ctx.textAlign = "center";
+  ctx.fillText(String(label).slice(0, 20), 160, 196);
+
+  return { type: "image", src: canvas.toDataURL("image/png") };
+}
+
+function readMediaFiles(fileList) {
+  const files = Array.from(fileList || []);
+  return Promise.all(
+    files.map(
+      (file) =>
+        new Promise((resolve) => {
+          const isVideo = Boolean(file.type && file.type.startsWith("video/"));
+          const reader = new FileReader();
+          reader.onload = () => {
+            resolve({
+              type: isVideo ? "video" : "image",
+              src: reader.result
+            });
+          };
+          reader.onerror = () => {
+            resolve({
+              type: isVideo ? "video" : "image",
+              src: URL.createObjectURL(file)
+            });
+          };
+          reader.readAsDataURL(file);
+        })
+    )
+  );
+}
+
+const works = loadData("asplast_works_v16", DEFAULT_WORKS);
+const clients = loadData("asplast_clients_v16", DEFAULT_CLIENTS);
+const systems = loadData("asplast_systems_v16", DEFAULT_SYSTEMS);
+const accessories = loadData("asplast_accessories_v16", DEFAULT_ACCESSORIES);
+const services = loadData("asplast_services_v16", DEFAULT_SERVICES);
+const reviews = loadData("asplast_reviews_v16", [
+  {
+    id: 1,
+    author: "Алексей",
+    viaGoogle: false,
+    media: [],
+    text: {
+      ru: "Поставили окна за один день, аккуратно, тихо и без сквозняков.",
+      kz: "Терезелерді бір күнде ұқыпты орнатты, тыныш әрі жел өтпейді."
+    }
+  }
+]);
+let googleUser = loadData("asplast_google_user", null);
+
+function containsProfanity(text) {
+  const map = { a: "а", e: "е", o: "о", p: "р", c: "с", x: "х", y: "у", k: "к", m: "м", t: "т" };
+  const normalized = text
+    .toLowerCase()
+    .replace(/[aeopcxymkt]/g, (ch) => map[ch] || ch)
+    .replace(/[^a-zа-яёәіңғүұқөһ]/g, "");
+  return BAD_WORDS.some((word) => normalized.includes(word));
+}
+
+function updateOwnerControls() {
+  const t = UI_TEXT[currentLang];
+  document.getElementById("adminToggleBtn").classList.toggle("active", isOwner);
+  document.getElementById("changePinBtn").textContent = t.changePinBtn;
+  document.getElementById("logoutOwnerBtn").textContent = t.logoutOwnerBtn;
+  document.querySelectorAll(".owner-only").forEach((el) => {
+    el.hidden = !isOwner;
+  });
+  if (!isOwner) {
+    document.querySelectorAll(".owner-form").forEach((form) => {
+      form.hidden = true;
+    });
+  }
+}
+
+const adminModal = document.getElementById("adminModal");
+const adminPinInput = document.getElementById("adminPinInput");
+const adminError = document.getElementById("adminError");
+function closeAdminModal() {
+adminModal.classList.remove("open");
+adminModal.setAttribute("aria-hidden", "true");
+adminError.textContent = "";
+adminPinInput.value = "";
+}
+document.getElementById("adminToggleBtn").addEventListener("click", () => {
+if (isOwner) {
+isOwner = false;
+try {
+sessionStorage.setItem("asplast_owner", "0");
+} catch {}
+applyLanguage();
+return;
+}
+adminError.textContent = "";
+adminPinInput.value = "";
+adminModal.classList.add("open");
+adminModal.setAttribute("aria-hidden", "false");
+adminPinInput.focus();
+});
+document.getElementById("closeAdminBtn").addEventListener("click", closeAdminModal);
+adminModal.addEventListener("click", (e) => {
+if (e.target === adminModal) closeAdminModal();
+});
+document.getElementById("adminLoginForm").addEventListener("submit", (e) => {
+e.preventDefault();
+if (adminPinInput.value.trim() === ownerPin) {
+isOwner = true;
+try {
+sessionStorage.setItem("asplast_owner", "1");
+} catch {}
+closeAdminModal();
+applyLanguage();
+} else {
+adminError.textContent = UI_TEXT[currentLang].adminWrong;
+}
+});
+document.getElementById("logoutOwnerBtn").addEventListener("click", () => {
+isOwner = false;
+try {
+sessionStorage.setItem("asplast_owner", "0");
+} catch {}
+applyLanguage();
+});
+const pinModal = document.getElementById("pinModal");
+const newPinInput = document.getElementById("newPinInput");
+const pinStatus = document.getElementById("pinStatus");
+function closePinModal() {
+pinModal.classList.remove("open");
+pinModal.setAttribute("aria-hidden", "true");
+pinStatus.textContent = "";
+newPinInput.value = "";
+}
+document.getElementById("changePinBtn").addEventListener("click", () => {
+if (!isOwner) return;
+pinStatus.textContent = "";
+newPinInput.value = "";
+pinModal.classList.add("open");
+pinModal.setAttribute("aria-hidden", "false");
+newPinInput.focus();
+});
+document.getElementById("closePinBtn").addEventListener("click", closePinModal);
+pinModal.addEventListener("click", (e) => {
+if (e.target === pinModal) closePinModal();
+});
+document.getElementById("pinChangeForm").addEventListener("submit", (e) => {
+e.preventDefault();
+const next = newPinInput.value.trim();
+if (!next) return;
+ownerPin = next;
+saveData("asplast_owner_pin", ownerPin);
+pinStatus.textContent = UI_TEXT[currentLang].pinSaved;
+newPinInput.value = "";
+});
+document.querySelectorAll("[data-toggle-form]").forEach((btn) => {
+btn.addEventListener("click", () => {
+if (!isOwner) return;
+const form = document.getElementById(btn.dataset.toggleForm);
+form.hidden = !form.hidden;
+});
+});
+const navLinks = document.querySelectorAll(".nav-link");
+const sections = document.querySelectorAll(".page-section");
+function openSection(sectionName) {
+navLinks.forEach((b) => b.classList.toggle("active", b.dataset.section === sectionName));
+sections.forEach((s) => s.classList.toggle("active", s.id === "section-" + sectionName));
+}
+navLinks.forEach((btn) => {
+btn.addEventListener("click", () => openSection(btn.dataset.section));
+});
+function checkQrHash() {
+const hash = window.location.hash;
+const parts = QR_REVIEWS_URL.split("#");
+const qrTail = parts.length > 1 ? "#" + parts[1] : "#reviews";
+if (hash === "#reviews" || hash === qrTail) {
+openSection("reviews");
+}
+}
+window.addEventListener("hashchange", checkQrHash);
+document.querySelectorAll(".lang-btn").forEach((btn) => {
+btn.addEventListener("click", () => {
+currentLang = btn.dataset.lang;
+document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+applyLanguage();
+});
+});
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightboxImg");
+const lightboxVideo = document.getElementById("lightboxVideo");
+const lightboxCaption = document.getElementById("lightboxCaption");
+function openLightbox(mediaItem, caption) {
+const item = typeof mediaItem === "string" ? { type: "image", src: mediaItem } : mediaItem;
+if (item.type === "video") {
+lightboxImg.hidden = true;
+lightboxImg.src = EMPTY_GIF;
+lightboxVideo.hidden = false;
+lightboxVideo.src = item.src;
+lightboxVideo.play().catch(() => {});
+} else {
+lightboxVideo.pause();
+lightboxVideo.hidden = true;
+lightboxVideo.removeAttribute("src");
+lightboxImg.hidden = false;
+lightboxImg.src = item.src;
+}
+lightboxCaption.textContent = caption || "";
+lightbox.classList.add("open");
+lightbox.setAttribute("aria-hidden", "false");
+}
+function closeLightbox() {
+lightbox.classList.remove("open");
+lightbox.setAttribute("aria-hidden", "true");
+lightboxImg.src = EMPTY_GIF;
+lightboxVideo.pause();
+lightboxVideo.hidden = true;
+lightboxVideo.removeAttribute("src");
+}
+document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+lightbox.addEventListener("click", (e) => {
+if (e.target === lightbox) closeLightbox();
+});
+document.addEventListener("keydown", (e) => {
+if (e.key === "Escape") {
+closeLightbox();
+closeAdminModal();
+closePinModal();
+}
+});
+function buildMediaStrip(mediaList, labelText, usePlaceholder) {
+const strip = document.createElement("div");
+strip.className = "thumbs-strip";
+const hasItems = Array.isArray(mediaList) && mediaList.length > 0;
+if (!hasItems && !usePlaceholder) return strip;
+const list = hasItems ? mediaList : [makeWindowPreview(labelText)];
+list.forEach((raw) => {
+const item = typeof raw === "string" ? { type: "image", src: raw } : raw;
+if (item.type === "video") {
+const wrap = document.createElement("div");
+wrap.className = "video-thumb-wrap";
+const video = document.createElement("video");
+video.src = item.src;
+video.muted = true;
+video.preload = "metadata";
+const badge = document.createElement("span");
+badge.className = "video-badge";
+badge.textContent = "▶";
+wrap.append(video, badge);
+wrap.addEventListener("click", () => openLightbox(item, labelText));
+strip.appendChild(wrap);
+} else {
+const img = document.createElement("img");
+img.src = item.src;
+img.alt = labelText;
+img.className = "thumb";
+img.addEventListener("click", () => openLightbox(item, labelText));
+strip.appendChild(img);
+}
+});
+return strip;
+}
+function renderPhotoCollection(listId, items, storageKey, fieldName, cardClass, titleClass) {
+const t = UI_TEXT[currentLang];
+const container = document.getElementById(listId);
+container.innerHTML = "";
+items.forEach((item, index) => {
+const row = document.createElement("div");
+row.className = "card " + cardClass;
+const text = pickText(item[fieldName]);
+const head = document.createElement("div");
+head.className = "row-head";
+const title = document.createElement("div");
+title.className = titleClass;
+title.textContent = text;
+head.appendChild(title);
+if (isOwner) {
+const actions = document.createElement("div");
+actions.className = "row-actions";
+const addLabel = document.createElement("label");
+addLabel.className = "upload-inline";
+addLabel.textContent = t.addMedia;
+const input = document.createElement("input");
+input.type = "file";
+input.accept = "image/,video/";
+input.multiple = true;
+input.addEventListener("change", async () => {
+const added = await readMediaFiles(input.files);
+if (added.length === 0) return;
+const existing = Array.isArray(items[index].media) ? items[index].media : [];
+items[index].media = existing.concat(added);
+saveData(storageKey, items);
+renderAllCollections();
+});
+addLabel.appendChild(input);
+const delBtn = document.createElement("button");
+delBtn.type = "button";
+delBtn.className = "btn-delete";
+delBtn.textContent = t.deleteBtn;
+delBtn.addEventListener("click", () => {
+items.splice(index, 1);
+saveData(storageKey, items);
+renderAllCollections();
+});
+actions.append(addLabel, delBtn);
+head.appendChild(actions);
+}
+row.append(head, buildMediaStrip(item.media, text, true));
+container.appendChild(row);
+});
+}
+function renderAllCollections() {
+renderPhotoCollection("worksList", works, "asplast_works_v16", "caption", "work-card", "work-caption");
+renderPhotoCollection("clientsList", clients, "asplast_clients_v16", "name", "client-row", "client-name");
+renderPhotoCollection("systemsList", systems, "asplast_systems_v16", "name", "client-row", "client-name");
+renderPhotoCollection("accessoriesList", accessories, "asplast_accessories_v16", "name", "client-row", "client-name");
+renderPhotoCollection("servicesList", services, "asplast_services_v16", "name", "client-row", "client-name");
+}
+function bindCollectionForm(formId, ruId, kzId, fileId, items, storageKey, fieldName) {
+document.getElementById(formId).addEventListener("submit", async (e) => {
+e.preventDefault();
+if (!isOwner) return;
+const ru = document.getElementById(ruId).value.trim();
+const kz = document.getElementById(kzId).value.trim() || ru;
+const media = await readMediaFiles(document.getElementById(fileId).files);
+const entry = { media };
+entry[fieldName] = { ru, kz };
+items.unshift(entry);
+saveData(storageKey, items);
+renderAllCollections();
+e.target.reset();
+});
+}
+bindCollectionForm("workForm", "workCaptionRu", "workCaptionKz", "workMedia", works, "asplast_works_v16", "caption");
+bindCollectionForm("clientForm", "clientNameRu", "clientNameKz", "clientMedia", clients, "asplast_clients_v16", "name");
+bindCollectionForm("systemsForm", "systemsNameRu", "systemsNameKz", "systemsMedia", systems, "asplast_systems_v16", "name");
+bindCollectionForm("accessoriesForm", "accessoriesNameRu", "accessoriesNameKz", "accessoriesMedia", accessories, "asplast_accessories_v16", "name");
+bindCollectionForm("servicesForm", "servicesNameRu", "servicesNameKz", "servicesMedia", services, "asplast_services_v16", "name");
+function renderReviews() {
+const t = UI_TEXT[currentLang];
+const myIds = getMyReviewIds();
+const list = document.getElementById("reviewsList");
+list.innerHTML = "";
+reviews.forEach((rev, index) => {
+const card = document.createElement("div");
+card.className = "card review-row";
+const body = document.createElement("div");
+body.className = "review-body";
+const author = document.createElement("strong");
+author.textContent = rev.author;
+if (rev.viaGoogle) {
+const badge = document.createElement("span");
+badge.className = "review-meta";
+badge.textContent = "Google";
+author.appendChild(badge);
+}
+const p = document.createElement("p");
+p.textContent = pickText(rev.text);
+body.append(author, p);
+if (Array.isArray(rev.media) && rev.media.length > 0) {
+body.appendChild(buildMediaStrip(rev.media, rev.author, false));
+}
+card.appendChild(body);
+const canDelete = isOwner || myIds.includes(rev.id);
+if (canDelete) {
+const delBtn = document.createElement("button");
+delBtn.type = "button";
+delBtn.className = "btn-delete";
+delBtn.textContent = t.deleteBtn;
+delBtn.addEventListener("click", () => {
+reviews.splice(index, 1);
+saveData("asplast_reviews_v16", reviews);
+renderReviews();
+});
+card.appendChild(delBtn);
+}
+list.appendChild(card);
+});
+}
+function renderAuth() {
+const t = UI_TEXT[currentLang];
+const info = document.getElementById("googleUserInfo");
+const signInBtn = document.getElementById("googleSignInBtn");
+const signOutBtn = document.getElementById("googleSignOutBtn");
+const authorInput = document.getElementById("reviewAuthor");
+signInBtn.textContent = t.googleBtn;
+signOutBtn.textContent = t.googleOut;
+if (googleUser) {
+info.textContent = "Google: " + googleUser;
+authorInput.value = googleUser;
+signOutBtn.hidden = false;
+} else {
+info.textContent = t.guestAuth;
+signOutBtn.hidden = true;
+}
+}
+document.getElementById("googleSignInBtn").addEventListener("click", () => {
+const value = window.prompt(UI_TEXT[currentLang].googlePrompt, googleUser || "");
+if (!value || !value.trim()) return;
+googleUser = value.trim();
+saveData("asplast_google_user", googleUser);
+renderAuth();
+});
+document.getElementById("googleSignOutBtn").addEventListener("click", () => {
+googleUser = null;
+saveData("asplast_google_user", null);
+document.getElementById("reviewAuthor").value = "";
+renderAuth();
+});
+function getFullQrAddress() {
+if (QR_REVIEWS_URL.startsWith("http")) return QR_REVIEWS_URL;
+return window.location.href.split("#")[0] + QR_REVIEWS_URL;
+}
+document.getElementById("copyQrBtn").addEventListener("click", () => {
+const addr = getFullQrAddress();
+if (navigator.clipboard) {
+navigator.clipboard.writeText(addr).catch(() => {});
+}
+const btn = document.getElementById("copyQrBtn");
+btn.textContent = UI_TEXT[currentLang].copiedBtn;
+setTimeout(() => {
+btn.textContent = UI_TEXT[currentLang].copyBtn;
+}, 1500);
+});
+document.getElementById("reviewForm").addEventListener("submit", async (e) => {
+e.preventDefault();
+const errorEl = document.getElementById("reviewError");
+const author = document.getElementById("reviewAuthor").value.trim();
+const text = document.getElementById("reviewText").value.trim();
+if (containsProfanity(author) || containsProfanity(text)) {
+errorEl.textContent = UI_TEXT[currentLang].profanityError;
+return;
+}
+const mediaInput = document.getElementById("reviewMedia");
+const media = await readMediaFiles(mediaInput.files);
+const newId = Date.now();
+errorEl.textContent = "";
+reviews.unshift({
+id: newId,
+author,
+viaGoogle: Boolean(googleUser && author === googleUser),
+media,
+text: { ru: text, kz: text }
+});
+addMyReviewId(newId);
+saveData("asplast_reviews_v16", reviews);
+renderReviews();
+document.getElementById("reviewText").value = "";
+mediaInput.value = "";
+if (!googleUser) {
+document.getElementById("reviewAuthor").value = "";
+}
+});
+function applyLanguage() {
+const t = UI_TEXT[currentLang];
+document.documentElement.lang = currentLang;
+document.getElementById("brandSuffix").textContent = BRAND_SUFFIX;
+document.title = "AS-plast." + BRAND_SUFFIX;
+document.getElementById("adminModalTitle").textContent = t.adminModalTitle;
+document.getElementById("adminPinInput").placeholder = t.adminPinPlaceholder;
+document.getElementById("adminLoginBtn").textContent = t.adminLoginBtn;
+document.getElementById("pinModalTitle").textContent = t.pinModalTitle;
+document.getElementById("newPinInput").placeholder = t.newPinPlaceholder;
+document.getElementById("pinSaveBtn").textContent = t.pinSaveBtn;
+const phoneEl = document.getElementById("phoneLink");
+phoneEl.textContent = pickText(PHONE_DISPLAY);
+phoneEl.href = "tel:" + PHONE_LINK;
+document.getElementById("whatsappLink").href = "wa.me" + WHATSAPP_NUMBER;
+document.getElementById("scheduleText").textContent = pickText(SCHEDULE);
+document.getElementById("navHome").textContent = t.navHome;
+document.getElementById("navSystems").textContent = t.navSystems;
+document.getElementById("navAccessories").textContent = t.navAccessories;
+document.getElementById("navServices").textContent = t.navServices;
+document.getElementById("navReviews").textContent = t.navReviews;
+document.getElementById("worksTitle").textContent = t.worksTitle;
+document.getElementById("toggleWorkFormBtn").textContent = t.toggleWorkForm;
+document.getElementById("workCaptionRu").placeholder = t.workCaptionRu;
+document.getElementById("workCaptionKz").placeholder = t.workCaptionKz;
+document.getElementById("workSubmitBtn").textContent = t.workSubmit;
+document.getElementById("clientsTitle").textContent = t.clientsTitle;
+document.getElementById("toggleClientFormBtn").textContent = t.toggleClientForm;
+document.getElementById("clientNameRu").placeholder = t.clientNameRu;
+document.getElementById("clientNameKz").placeholder = t.clientNameKz;
+document.getElementById("clientSubmitBtn").textContent = t.clientSubmit;
+document.getElementById("systemsTitle").textContent = t.navSystems;
+document.getElementById("toggleSystemsFormBtn").textContent = t.toggleItemForm;
+document.getElementById("systemsNameRu").placeholder = t.itemNameRu;
+document.getElementById("systemsNameKz").placeholder = t.itemNameKz;
+document.getElementById("systemsSubmitBtn").textContent = t.itemSubmit;
+document.getElementById("accessoriesTitle").textContent = t.navAccessories;
+document.getElementById("toggleAccessoriesFormBtn").textContent = t.toggleItemForm;
+document.getElementById("accessoriesNameRu").placeholder = t.itemNameRu;
+document.getElementById("accessoriesNameKz").placeholder = t.itemNameKz;
+document.getElementById("accessoriesSubmitBtn").textContent = t.itemSubmit;
+document.getElementById("servicesTitle").textContent = t.navServices;
+document.getElementById("toggleServicesFormBtn").textContent = t.toggleItemForm;
+document.getElementById("servicesNameRu").placeholder = t.itemNameRu;
+document.getElementById("servicesNameKz").placeholder = t.itemNameKz;
+document.getElementById("servicesSubmitBtn").textContent = t.itemSubmit;
+document.getElementById("reviewsTitle").textContent = t.reviewsTitle;
+document.getElementById("qrLabel").textContent = t.qrLabel;
+document.getElementById("qrAddressPreview").textContent = getFullQrAddress();
+document.getElementById("copyQrBtn").textContent = t.copyBtn;
+document.getElementById("reviewAuthor").placeholder = t.reviewAuthor;
+document.getElementById("reviewText").placeholder = t.reviewText;
+document.getElementById("reviewSubmitBtn").textContent = t.reviewSubmit;
+updateOwnerControls();
+renderAuth();
+renderAllCollections();
+renderReviews();
+}
+applyLanguage();
+checkQrHash();
+</script>
+</body>
+</html>
